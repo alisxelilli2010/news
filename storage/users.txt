@@ -1,0 +1,14 @@
+[
+    {
+        "id": 0,
+        "name": "alish",
+        "email": "ax123@gmail.com",
+        "password": "$2y$10$0t\/p37tANPCPmV9xHOIQQubyhsOMYux4JlMYQX\/qwgnNV12N8cNW6"
+    },
+    {
+        "id": 1,
+        "name": "alish",
+        "email": "ax1234@gmail.com",
+        "password": "$2y$10$4NJk.BodSItZi5hUNCixhO3SFL9VWNyoE9mgi7hivTvin.\/bdrEY6"
+    }
+]
